@@ -23,12 +23,12 @@
 **Quant & Algo Developer Intern | Futures First**
 *September 2025 – June 2026*
 
-Developed real-time pricing systems, portfolio management features and internal dashboards using React, Redux, Lightstreamer and backend services.
+- Developed real-time pricing systems, portfolio management features and internal dashboards using React, Redux, Lightstreamer and backend services.
 
 **Research Intern | Cellular Automata India**
 *May 2024 – October 2024*
 
-Worked on Cellular Automata-based pattern classification, developing a 5-neighborhood classifier that achieved 20–30% higher efficiency across seven benchmark datasets. The research was published in Springer Nature.
+- Worked on Cellular Automata-based pattern classification, developing a 5-neighborhood classifier that achieved 20–30% higher efficiency across seven benchmark datasets. The research was published in Springer Nature.
 
 ---
 

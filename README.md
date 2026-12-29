@@ -1,7 +1,7 @@
 # Hi, I'm Priya!
 
 <div align="center">
-  **Visit My Portfolio:** [priya-portfolio-liard.vercel.app](https://priya-portfolio-liard.vercel.app/)
+  Visit My Portfolio: https://priya-portfolio-liard.vercel.app/
 </div>
 
 ---
@@ -9,7 +9,7 @@
 ## About Me
 
 - Software Engineer at **Futures First**, working on trading technology, quantitative tools and real-time systems.
-- B.Tech in Computer Science and Engineering from Institute of Engineering & Management, Kolkata (CGPA: **9.75/10**).
+- B.Tech in Computer Science and Engineering from Institute of Engineering & Management, Kolkata (CGPA: **9.67/10**).
 - Interested in software engineering, problem-solving and building reliable, high-performance systems.
 - Areas of interest: C++, Algorithms, Data Structures, System Design and AI/ML.
 
@@ -19,8 +19,8 @@
 
 **Software Engineer | Futures First**
 
-- Working on the development and enhancement of PRO, an internal trading platform, contributing to price pipelines, trading modules and analytical tools.
-- Developed and enhanced price pipelines across multiple trading modules, supporting both quoted and user-created instruments.
+- Worked on the development and enhancement of PRO, a central portfolio management platform.
+- Developed and enhanced kafka data pipeline, price pipelines across multiple trading modules supporting both quoted and user-created instruments.
 - Built Trade Journal and Trade Journal Analysis modules for trade tracking and analysis.
 - Contributed to Portfolio Manager backend development, including database schemas, APIs, P&L calculations and position management.
 - Developed and maintained branch-level trading dashboards, improving access to market data, price structures and trading insights.

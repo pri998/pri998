@@ -87,8 +87,21 @@
 ---
 
 ## Connect With Me
+<p align="left">
+  <a href="mailto:priyakumari1501k@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-red?logo=gmail&style=flat" />
+  </a>
+  <a href="https://www.linkedin.com/in/priya998">
+    <img src="https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&style=flat" />
+  </a>
+  <a href="https://github.com/pri998">
+    <img src="https://img.shields.io/badge/GitHub-black?logo=github&style=flat" />
+  </a>
+</p>
 
-\<p align="left">   \<a href="mailto\:priyakumari1501k\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-red?logo=gmail&style=flat](https://img.shields.io/badge/Gmail-red?logo=gmail\&style=flat)" />   \</a>   \<a href="[https://www.linkedin.com/in/priya998](https://www.linkedin.com/in/priya998)">     \<img src="[https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&style=flat](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin\&style=flat)" />   \</a>   \<a href="[https://github.com/pri998](https://github.com/pri998)">     \<img src="[https://img.shields.io/badge/GitHub-black?logo=github&style=flat](https://img.shields.io/badge/GitHub-black?logo=github\&style=flat)" />   \</a> \</p>
+<p align="center">
+  <i>Code with passion. Build with purpose. Learn without limits.</i>
+</p>
 
 ---
 

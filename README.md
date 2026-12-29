@@ -18,26 +18,17 @@
 **Software Engineer | Futures First**
 *July 2026 – Present*
 
-- Contributing to the development and enhancement of PRO, a central trading platform integrating portfolio data, positions, fills, P&L and historical trades.
-- Developed and enhanced Kafka-based data pipelines and real-time price pipelines across multiple trading modules, supporting quoted and user-created instruments.
-- Built Trade Journal and Trade Journal Analysis modules, enabling traders to record observations, review historical executions and analyze trading behaviour.
-- Developed real-time and historical market-data analytics tools, including live fills dashboards and OHLC-based range-bound analysis.
-- Contributed to Portfolio Manager backend development, including database schemas, REST APIs, P&L calculations and position management.
-- Developed and maintained branch-level trading dashboards, improving access to market data, price structures and trading insights.
+- Worked on building central trading platform, developing trading modules, real-time data pipelines, portfolio analytics and internal tools using JavaScript, Node.js, Kafka and MongoDB.
 
 **Quant & Algo Developer Intern | Futures First**
 *September 2025 – June 2026*
 
-- Built an end-to-end real-time pricing system using Lightstreamer, React, Redux and backend services, supporting multiple products, strategies, contracts and user-defined instruments.
-- Developed the foundational Portfolio Risk Optimizer platform to provide traders with a centralized view of portfolio activity and risk.
-- Developed internal dashboards and data visualization tools using JavaScript and REST APIs, reducing manual tracking effort and improving access to position analysis and live data.
+Developed real-time pricing systems, portfolio management features and internal dashboards using React, Redux, Lightstreamer and backend services.
 
 **Research Intern | Cellular Automata India**
 *May 2024 – October 2024*
 
-- Designed a 5-neighborhood Cellular Automata (CA)-based pattern classifier, achieving 20–30% higher efficiency than conventional classifiers across 7 benchmark datasets.
-- Analyzed over 1 lakh 5-neighborhood binary CA rules and selected 150 optimal rules with stable single-length cyclic behaviour.
-- Research work selected for the 4th Asian Symposium on Cellular Automata Technology (ASCAT) and published in Springer Nature.
+Worked on Cellular Automata-based pattern classification, developing a 5-neighborhood classifier that achieved 20–30% higher efficiency across seven benchmark datasets. The research was published in Springer Nature.
 
 ---
 
@@ -104,7 +95,3 @@
 </p>
 
 ---
-
-\<p align="center">
-&#x20; \<i>Code with passion. Build with purpose. Learn without limits.\</i>
-\</p>
